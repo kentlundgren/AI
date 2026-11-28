@@ -17,12 +17,19 @@ Den långa originalversionen finns sparad som `Claude-old.md` – den ska **inte
 - Permanenta agenter ligger i `.claude/agents/` och ska ha **beskrivande namn** (t.ex. `researcher.md`, `math-tutor.md`), aldrig `agent1.md`.
 - Agentfiler följer Claude Codes YAML-frontmatter-format (name, description, tools, model).
 
+## Skills (on-demand)
+Följande skills finns i `.claude/skills/` och laddas bara när de behövs:
+- **ny-projekt-ai** – arbetsflöde för att starta ett nytt underprojekt
+- **agent-mallar** – fördefinierade agentuppsättningar
+- **skapa-permanent-agent** – namngivning och YAML-mall för permanenta agenter
+
+Alla tre är skapade utifrån den ursprungliga långa versionen (Claude-old.md).
+
 ## Nytt projekt – arbetsflöde
 1. Läs denna fil.
-2. Fråga om projektnamn, typ, syfte och målgrupp.
-3. Föreslå 2–3 alternativa agentuppsättningar (minimal / standard / omfattande).
-4. Skapa README.md + index.html när strukturen är klar.
-5. Uppdatera rotens README.md och denna CLAUDE.md under "Aktiva underprojekt".
+2. Använd skillen `ny-projekt-ai` (och vid behov `agent-mallar` + `skapa-permanent-agent`).
+3. Skapa README.md + index.html när strukturen är klar.
+4. Uppdatera rotens README.md och denna CLAUDE.md under "Aktiva underprojekt".
 
 ## Dokumentationsstandard
 - Varje underprojekt ska ha egen `README.md` och `index.html`.
